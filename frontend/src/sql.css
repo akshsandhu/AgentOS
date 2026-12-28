@@ -1,0 +1,116 @@
+.sql-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.sql-panel h3,
+.sql-panel h4,
+.sql-panel p {
+  margin: 0;
+}
+
+.sql-panel h3,
+.sql-panel h4 {
+  color: #c5b5ff;
+}
+
+.sql-section,
+.sql-schema {
+  border: 1px solid #303342;
+  background: #141620;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.sql-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sql-schema summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.sql-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #3a3d50;
+  border-radius: 8px;
+  padding: 12px;
+  background: #10121b;
+  color: #eef0f8;
+  font: inherit;
+  resize: vertical;
+}
+
+.sql-panel .sql-question {
+  min-height: 95px;
+}
+
+.sql-panel .sql-editor {
+  min-height: 170px;
+  font-family: Consolas, monospace;
+}
+
+.sql-panel textarea:focus {
+  outline: 2px solid #a593f7;
+}
+
+.sql-check {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  font-size: 14px;
+}
+
+.sql-check input {
+  accent-color: #a593f7;
+}
+
+.sql-panel .sql-button {
+  align-self: flex-start;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 9px;
+  background: #aa98f7;
+  color: #161326;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sql-panel .sql-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sql-error {
+  color: #ff9ca8;
+  overflow-wrap: anywhere;
+}
+
+.sql-scroll {
+  overflow: auto;
+  max-height: 500px;
+}
+
+.sql-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sql-table th,
+.sql-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #303342;
+  overflow-wrap: anywhere;
+  min-width: 70px;
+}
+
+.sql-table th {
+  color: #c5b5ff;
+}

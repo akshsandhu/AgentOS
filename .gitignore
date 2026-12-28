@@ -1,0 +1,57 @@
+# Credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node dependencies
+node_modules/
+dist/
+
+# Local databases and uploaded user data
+backend/data/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.db
+*.db-wal
+*.db-shm
+
+# Retrieval indexes and caches
+*.faiss
+.cache/
+
+# Generated frontend build
+backend/agentos/static/
+
+# Raw benchmark outputs
+backend/benchmarks/results/
+
+# Generated reports and debugging files
+backend/agentos_report.pdf
+backend/agentos_report.xlsx
+backend/test_error.txt
+*.log
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

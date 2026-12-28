@@ -1,0 +1,11 @@
+order_id,region,amount,status
+1001,North,120,paid
+1002,South,85,paid
+1003,North,460,pending
+1004,West,92,paid
+1005,East,,pending
+1006,North,999,review
+1007,South,150,paid
+1007,South,150,paid
+1008,West,75,paid
+1009,East,135,paid
